@@ -1,13 +1,5 @@
-"""Tasklist package for managing tasks.
+__version__ = "1.0.0"
+__all__ = ["store", "tasks"]
 
-This package provides core functionality for task management,
-including adding, listing, completing, and deleting tasks.
-"""
-__all__ = [
-    "add_task",
-    "list_tasks",
-    "complete_task",
-    "delete_task",
-    "store",
-]
-__version__ = "0.1.0"
+from . import store
+from . import tasks
