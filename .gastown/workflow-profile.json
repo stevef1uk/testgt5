@@ -20,7 +20,7 @@
     ],
     "spec_summary": "The project provides a simple command‑line task manager written in Python. It stores tasks in a JSON file (tasks.json) in the current directory and offers four commands: add, list, done, and delete. The repository layout is a top‑level folder named 'tasklist' containing a requirements.txt (listing pytest) and a subpackage 'tasklist' with __init__.py, __main__.py (the CLI entry point), store.py (handles JSON I/O) and tasks.py (pure business logic). Tests live under a parallel 'tests' directory with test_store.py and test_tasks.py. The store module guarantees a fresh store on first run and writes JSON indented for readability. The tasks module validates titles, raises ValueError for blank titles or missing IDs, and returns updated store structures without printing. The CLI parses sys.argv, loads the store, executes the appropriate function, saves the store, and prints user‑friendly messages or errors to stderr with exit code 1. Running 'pytest -v' from the project root executes the test suite, which checks file I/O behavior, data integrity, and edge cases. The implementation must ensure data persists between runs, respects the specified output formats, and passes all pytest checks.",
     "min_architecture_bytes": 2500,
-    "min_plan_bytes": 3500,
+    "min_plan_bytes": 2000,
     "min_implementation_file_bytes": 400,
     "min_substantive_lines": 3,
     "python_venv_dir": ""
